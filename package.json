@@ -1,0 +1,23 @@
+{
+    "name": "quick-register",
+    "version": "1.0.0",
+    "description": "Simple Node.js package to register users easily by just providing email, password, and MongoDB URI.",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "node test.js"
+    },
+    "keywords": [
+        "auth",
+        "register",
+        "mongodb",
+        "npm",
+        "nodejs"
+    ],
+    "author": "Ixlosbek",
+    "license": "MIT",
+    "dependencies": {
+        "mongoose": "^8.0.0",
+        "bcryptjs": "^2.4.3"
+    }
+}
